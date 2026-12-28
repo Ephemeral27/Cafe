@@ -1,0 +1,16 @@
+
+button{
+    background-color: #f7d3c1;
+    color: #8fa070;
+    border: 2px outset #8fa070;
+    padding: 3px;
+    border-radius: 4px;
+    margin-left: 4px;
+    margin-right: 4px;
+
+}
+
+button:hover{
+    background-color: #8fa070;
+    color: #f7d3c1;
+}
